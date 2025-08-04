@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini IG Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-screen" id="login-screen">
+    <h2>登入</h2>
+    <input type="text" id="username" placeholder="請輸入用戶名" />
+    <button onclick="login()">登入</button>
+  </div>
+
+  <div class="main-screen" id="main-screen" style="display:none;">
+    <h2 id="welcome"></h2>
+    <textarea id="postContent" placeholder="想說點什麼？"></textarea><br/>
+    <button onclick="post()">發文</button>
+    <div id="feed"></div>
+
+    <div style="margin-top:20px;">
+      <h3>聊天室</h3>
+      <input type="text" id="chat-user" placeholder="好友帳號">
+      <button onclick="openChat(document.getElementById('chat-user').value)">打開聊天</button>
+    </div>
+
+    <div id="chat-box" style="display:none; border:1px solid #ccc; padding:10px; margin-top:10px;">
+      <h4 id="chat-title"></h4>
+      <div id="chat-messages" style="height:150px; overflow-y:auto; background:#f4f4f4; padding:10px;"></div>
+      <input type="text" id="chat-input" placeholder="輸入訊息">
+      <button onclick="sendMessage()">送出</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
